@@ -1,3 +1,1314 @@
-<a href="https://t.me/DETECTOROP" target="_blank" class="btn btn-primary">
-    🚀 Join Telegram
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TG DETECTOR | NEET 2027</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#05080e;
+    color:#fff;
+    line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(5,8,14,.88);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.nav{
+    max-width:1200px;
+    margin:auto;
+    padding:18px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.logo span{
+    color:#00e5ff;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:#9ba7b8;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.nav-links a:hover{
+    color:#00e5ff;
+}
+
+/* HERO */
+
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:80px 20px;
+    background:
+    radial-gradient(circle at 50% 25%,rgba(0,229,255,.14),transparent 38%);
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:30px;
+    color:#00e5ff;
+    background:rgba(0,229,255,.08);
+    border:1px solid rgba(0,229,255,.3);
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:1px;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:clamp(50px,9vw,100px);
+    line-height:.95;
+    letter-spacing:-4px;
+    font-weight:900;
+}
+
+.hero h1 span{
+    color:#00e5ff;
+}
+
+.hero p{
+    max-width:700px;
+    margin:28px auto;
+    color:#9aa6b8;
+    font-size:18px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:14px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.25s;
+}
+
+.primary{
+    background:#00e5ff;
+    color:#001014;
+}
+
+.primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 30px rgba(0,229,255,.25);
+}
+
+.outline{
+    color:white;
+    border:1px solid #334052;
+}
+
+.outline:hover{
+    border-color:#00e5ff;
+    color:#00e5ff;
+}
+
+/* STATS */
+
+.stats{
+    max-width:1050px;
+    margin:-40px auto 70px;
+    padding:0 20px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.stat{
+    background:#0d131d;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;
+    padding:25px;
+    text-align:center;
+}
+
+.stat h2{
+    color:#00e5ff;
+    font-size:32px;
+}
+
+.stat p{
+    color:#8995a8;
+    font-size:14px;
+}
+
+/* GENERAL */
+
+section{
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1150px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title small{
+    color:#00e5ff;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.section-title h2{
+    font-size:42px;
+    margin:8px 0;
+}
+
+.section-title p{
+    color:#8995a8;
+}
+
+/* SUBJECTS */
+
+.subjects{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.subject{
+    padding:30px;
+    border-radius:20px;
+    background:#0d131d;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.subject-icon{
+    font-size:42px;
+}
+
+.subject h3{
+    margin-top:10px;
+    font-size:24px;
+}
+
+.subject p{
+    color:#8995a8;
+    margin:10px 0;
+}
+
+/* LIBRARY */
+
+.library{
+    background:#080d15;
+}
+
+.search{
+    max-width:650px;
+    margin:0 auto 40px;
+}
+
+.search input{
+    width:100%;
+    padding:17px 20px;
+    border-radius:12px;
+    background:#0d131d;
+    border:1px solid #273447;
+    color:white;
+    outline:none;
+    font-size:15px;
+}
+
+.search input:focus{
+    border-color:#00e5ff;
+}
+
+.chapter-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.chapter{
+    background:#0d131d;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:22px;
+    transition:.25s;
+}
+
+.chapter:hover{
+    transform:translateY(-4px);
+    border-color:rgba(0,229,255,.35);
+}
+
+.chapter-number{
+    color:#00e5ff;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.chapter h3{
+    margin:8px 0;
+    font-size:18px;
+}
+
+.chapter p{
+    color:#788598;
+    font-size:13px;
+    margin-bottom:15px;
+}
+
+.chapter-buttons{
+    display:flex;
+    gap:8px;
+}
+
+.chapter-buttons a{
+    flex:1;
+    text-align:center;
+    padding:10px 5px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.open{
+    background:#00e5ff;
+    color:#001014;
+}
+
+.download{
+    border:1px solid #334052;
+    color:#fff;
+}
+
+/* ROADMAP */
+
+.roadmap{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.step{
+    background:#0d131d;
+    border:1px solid rgba(255,255,255,.08);
+    padding:25px;
+    border-radius:18px;
+}
+
+.step-number{
+    color:#00e5ff;
+    font-size:30px;
+    font-weight:900;
+}
+
+.step h3{
+    margin:5px 0;
+}
+
+.step p{
+    color:#8995a8;
+    font-size:14px;
+}
+
+/* TELEGRAM */
+
+.telegram{
+    text-align:center;
+    background:
+    radial-gradient(circle at center,rgba(0,229,255,.1),transparent 45%);
+}
+
+.telegram h2{
+    font-size:42px;
+}
+
+.telegram p{
+    color:#8995a8;
+    max-width:650px;
+    margin:12px auto;
+}
+
+/* FOOTER */
+
+footer{
+    border-top:1px solid rgba(255,255,255,.08);
+    text-align:center;
+    padding:40px 20px;
+    color:#697487;
+}
+
+footer strong{
+    color:#00e5ff;
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .subjects,
+    .chapter-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .roadmap{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:550px){
+
+    .hero h1{
+        font-size:52px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .stats,
+    .subjects,
+    .chapter-grid,
+    .roadmap{
+        grid-template-columns:1fr;
+    }
+
+    .section-title h2{
+        font-size:32px;
+    }
+
+    section{
+        padding:60px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+<div class="nav">
+
+<div class="logo">
+TG <span>DETECTOR</span>
+</div>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#subjects">Subjects</a>
+<a href="#library">Library</a>
+<a href="#roadmap">Roadmap</a>
+</div>
+
+</div>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="badge">
+🔥 TARGET NEET 2027
+</div>
+
+<h1>
+CRACK<br>
+<span>NEET 2027</span>
+</h1>
+
+<p>
+NCERT-focused question banks, active recall resources
+and high-yield study material for serious NEET aspirants.
+</p>
+
+<div class="buttons">
+
+<a href="#library" class="btn primary">
+📚 Explore Library
 </a>
+
+<a href="#roadmap" class="btn outline">
+🎯 NEET Roadmap
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- STATS -->
+
+<div class="stats">
+
+<div class="stat">
+<h2>20+</h2>
+<p>Master Banks</p>
+</div>
+
+<div class="stat">
+<h2>700+</h2>
+<p>Questions / Chapter</p>
+</div>
+
+<div class="stat">
+<h2>500</h2>
+<p>Practice MCQs</p>
+</div>
+
+<div class="stat">
+<h2>200</h2>
+<p>Active Recall</p>
+</div>
+
+</div>
+
+
+<!-- SUBJECTS -->
+
+<section id="subjects">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>PREPARE SMART</small>
+
+<h2>NEET Subjects</h2>
+
+<p>Everything you need to build a strong NEET foundation.</p>
+
+</div>
+
+<div class="subjects">
+
+<div class="subject">
+
+<div class="subject-icon">🧬</div>
+
+<h3>Biology</h3>
+
+<p>
+NCERT line-by-line question banks and active recall.
+</p>
+
+<a href="#library" class="btn primary">
+Explore Biology
+</a>
+
+</div>
+
+
+<div class="subject">
+
+<div class="subject-icon">⚛️</div>
+
+<h3>Physics</h3>
+
+<p>
+Concepts, formulas, numericals and NEET practice.
+</p>
+
+<span class="badge">COMING SOON</span>
+
+</div>
+
+
+<div class="subject">
+
+<div class="subject-icon">🧪</div>
+
+<h3>Chemistry</h3>
+
+<p>
+Physical, Organic and Inorganic Chemistry resources.
+</p>
+
+<span class="badge">COMING SOON</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- LIBRARY -->
+
+<section class="library" id="library">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>📚 MASTER QUESTION BANK</small>
+
+<h2>Class 11 Biology Library</h2>
+
+<p>
+700 Questions • 500 Practice • 200 Active Recall
+</p>
+
+</div>
+
+
+<div class="search">
+
+<input
+id="search"
+type="text"
+placeholder="🔍 Search Biology chapter..."
+onkeyup="searchChapters()">
+
+</div>
+
+
+<div class="chapter-grid" id="chapterGrid">
+
+
+<!-- 01 -->
+
+<div class="chapter">
+
+<div class="chapter-number">01</div>
+
+<h3>The Living World</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a
+class="open"
+target="_blank"
+href="The_Living_World_700_Questions.pdf">
+📖 Open
+</a>
+
+<a
+class="download"
+download
+href="The_Living_World_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 02 -->
+
+<div class="chapter">
+
+<div class="chapter-number">02</div>
+
+<h3>Biological Classification</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Biological_Classification_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Biological_Classification_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 03 -->
+
+<div class="chapter">
+
+<div class="chapter-number">03</div>
+
+<h3>Plant Kingdom</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Plant_Kingdom_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Plant_Kingdom_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 04 -->
+
+<div class="chapter">
+
+<div class="chapter-number">04</div>
+
+<h3>Animal Kingdom</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Animal_Kingdom_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Animal_Kingdom_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 05 -->
+
+<div class="chapter">
+
+<div class="chapter-number">05</div>
+
+<h3>Morphology of Flowering Plants</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Morphology_Of_Flowering_Plants_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Morphology_Of_Flowering_Plants_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 06 -->
+
+<div class="chapter">
+
+<div class="chapter-number">06</div>
+
+<h3>Anatomy of Flowering Plants</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Anatomy_Of_Flowering_Plants_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Anatomy_Of_Flowering_Plants_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 07 -->
+
+<div class="chapter">
+
+<div class="chapter-number">07</div>
+
+<h3>Structural Organisation in Animals</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Structural_Organisation_Animals_Tissues_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Structural_Organisation_Animals_Tissues_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 08 -->
+
+<div class="chapter">
+
+<div class="chapter-number">08</div>
+
+<h3>Cell: The Unit of Life</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Cell_The_Unit_Of_Life_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Cell_The_Unit_Of_Life_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 09 -->
+
+<div class="chapter">
+
+<div class="chapter-number">09</div>
+
+<h3>Biomolecules</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Biomolecules_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Biomolecules_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 10 -->
+
+<div class="chapter">
+
+<div class="chapter-number">10</div>
+
+<h3>Cell Cycle & Cell Division</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Cell_Cycle_And_Cell_Division_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Cell_Cycle_And_Cell_Division_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 11 -->
+
+<div class="chapter">
+
+<div class="chapter-number">11</div>
+
+<h3>Photosynthesis</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Photosynthesis_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Photosynthesis_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 12 -->
+
+<div class="chapter">
+
+<div class="chapter-number">12</div>
+
+<h3>Respiration in Plants</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Respiration_in_Plants_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Respiration_in_Plants_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 13 -->
+
+<div class="chapter">
+
+<div class="chapter-number">13</div>
+
+<h3>Plant Growth & Development</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Plant_Growth_and_Development_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Plant_Growth_and_Development_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 14 -->
+
+<div class="chapter">
+
+<div class="chapter-number">14</div>
+
+<h3>Breathing & Exchange of Gases</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="Breathing_And_Exchange_Of_Gases_700_Questions.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="Breathing_And_Exchange_Of_Gases_700_Questions.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 15 -->
+
+<div class="chapter">
+
+<div class="chapter-number">15</div>
+
+<h3>Body Fluids & Circulation</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Body_Fluids_and_Circulation_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Body_Fluids_and_Circulation_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 16 -->
+
+<div class="chapter">
+
+<div class="chapter-number">16</div>
+
+<h3>Excretory Products & Elimination</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Excretory_Products_and_Elimination_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Excretory_Products_and_Elimination_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 17 -->
+
+<div class="chapter">
+
+<div class="chapter-number">17</div>
+
+<h3>Locomotion & Movement</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Locomotion_and_Movement_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Locomotion_and_Movement_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 18 -->
+
+<div class="chapter">
+
+<div class="chapter-number">18</div>
+
+<h3>Neural Control & Coordination</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Neural_Control_and_Coordination_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Neural_Control_and_Coordination_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 19 -->
+
+<div class="chapter">
+
+<div class="chapter-number">19</div>
+
+<h3>Chemical Coordination & Integration</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Chemical_Coordination_and_Integration_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Chemical_Coordination_and_Integration_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+
+<!-- 20 -->
+
+<div class="chapter">
+
+<div class="chapter-number">20</div>
+
+<h3>Cockroach & Frog</h3>
+
+<p>700 Questions • Class 11 Biology</p>
+
+<div class="chapter-buttons">
+
+<a class="open" target="_blank"
+href="NCERT_Cockroach_and_Frog_700_Questions_MasterBank.pdf">
+📖 Open
+</a>
+
+<a class="download"
+download
+href="NCERT_Cockroach_and_Frog_700_Questions_MasterBank.pdf">
+⬇ Download
+</a>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ROADMAP -->
+
+<section id="roadmap">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>🎯 NEET 2027 STRATEGY</small>
+
+<h2>Learn → Practice → Revise → Test</h2>
+
+<p>
+A simple system for consistent preparation.
+</p>
+
+</div>
+
+
+<div class="roadmap">
+
+<div class="step">
+<div class="step-number">01</div>
+<h3>Learn</h3>
+<p>Study concepts and read NCERT carefully.</p>
+</div>
+
+<div class="step">
+<div class="step-number">02</div>
+<h3>Practice</h3>
+<p>Solve high-yield MCQs after every chapter.</p>
+</div>
+
+<div class="step">
+<div class="step-number">03</div>
+<h3>Revise</h3>
+<p>Use active recall and repeated revision.</p>
+</div>
+
+<div class="step">
+<div class="step-number">04</div>
+<h3>Test</h3>
+<p>Take tests and analyse your mistakes.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TELEGRAM -->
+
+<section class="telegram">
+
+<div class="container">
+
+<div class="badge">
+📢 JOIN TG DETECTOR
+</div>
+
+<h2>Stay Ahead for NEET 2027</h2>
+
+<p>
+Get new study materials, question banks and updates
+through the TG DETECTOR community.
+</p>
+
+<div class="buttons">
+
+<a
+href="https://t.me/DETECTOROP"
+target="_blank"
+class="btn primary">
+🚀 Join @DETECTOROP
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="logo">
+TG <strong>DETECTOR</strong>
+</div>
+
+<p style="margin-top:10px;">
+NEET 2027 Preparation • Biology Master Question Banks
+</p>
+
+<p style="margin-top:8px;">
+© 2026 TG DETECTOR
+</p>
+
+</footer>
+
+
+<script>
+
+function searchChapters(){
+
+    let input =
+    document.getElementById("search")
+    .value
+    .toLowerCase();
+
+    let chapters =
+    document.querySelectorAll(".chapter");
+
+    chapters.forEach(function(chapter){
+
+        let text =
+        chapter.innerText.toLowerCase();
+
+        chapter.style.display =
+        text.includes(input) ? "block" : "none";
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
