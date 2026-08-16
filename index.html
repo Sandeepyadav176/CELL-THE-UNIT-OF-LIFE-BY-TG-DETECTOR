@@ -1,77 +1,349 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cell: The Unit of Life</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background: #f4f4f4;
-            padding: 50px 20px;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        .box {
-            max-width: 700px;
-            margin: auto;
-            background: white;
-            padding: 40px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-        }
+<title>TG DETECTOR | Cell: The Unit of Life</title>
 
-        h1 {
-            color: #222;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        p {
-            color: #555;
-            font-size: 18px;
-        }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #080b12;
+    color: white;
+    min-height: 100vh;
+}
 
-        .button {
-            display: inline-block;
-            margin: 15px 8px;
-            padding: 14px 25px;
-            background: #24292f;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-        }
+/* HEADER */
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: rgba(8,11,18,0.9);
+}
 
-        .button:hover {
-            background: #444;
-        }
-    </style>
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00e5ff;
+}
+
+.badge {
+    padding: 8px 15px;
+    border: 1px solid #00e5ff;
+    border-radius: 30px;
+    color: #00e5ff;
+    font-size: 13px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px 50px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 30px;
+    background: rgba(0,229,255,0.1);
+    color: #00e5ff;
+    border: 1px solid rgba(0,229,255,0.3);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #00e5ff;
+}
+
+.subtitle {
+    color: #aeb6c7;
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* STATS */
+.stats {
+    max-width: 900px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 0 20px;
+}
+
+.stat {
+    padding: 25px;
+    background: #101520;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+}
+
+.stat h2 {
+    color: #00e5ff;
+    font-size: 32px;
+}
+
+.stat p {
+    color: #9ba5b7;
+    margin-top: 8px;
+}
+
+/* BOOKLET */
+.booklet {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card {
+    background: linear-gradient(145deg,#111824,#0c1018);
+    border: 1px solid rgba(0,229,255,0.18);
+    border-radius: 24px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+}
+
+.card h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aeb6c7;
+    line-height: 1.7;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.primary {
+    background: #00e5ff;
+    color: #001014;
+}
+
+.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0,229,255,0.25);
+}
+
+.secondary {
+    border: 1px solid #00e5ff;
+    color: #00e5ff;
+}
+
+.secondary:hover {
+    background: rgba(0,229,255,0.1);
+}
+
+/* PDF */
+.preview {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.preview h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pdf-box {
+    width: 100%;
+    height: 600px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.pdf-box iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    color: #737d90;
+}
+
+footer strong {
+    color: #00e5ff;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+
+    header {
+        padding: 20px;
+    }
+
+    .badge {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 60px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 25px 18px;
+    }
+
+    .pdf-box {
+        height: 500px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<div class="box">
+<header>
+    <div class="logo">TG <span>DETECTOR</span></div>
+    <div class="badge">NEET 2027</div>
+</header>
 
-    <h1>📚 Cell: The Unit of Life</h1>
+<section class="hero">
 
-    <p>700 Questions Booklet</p>
+    <div class="tag">🔥 NEET & COMPETITIVE BIOLOGY</div>
 
-    <p>
-        500 Practice Questions + 200 Active Recall Questions
+    <h1>
+        CELL: THE<br>
+        <span>UNIT OF LIFE</span>
+    </h1>
+
+    <p class="subtitle">
+        Master NCERT with our high-yield question booklet designed
+        for serious NEET aspirants.
     </p>
 
-    <a class="button"
-       href="Cell_The_Unit_Of_Life_700_Questions.pdf"
-       target="_blank">
-       📖 Open PDF
-    </a>
+</section>
 
-    <a class="button"
-       href="Cell_The_Unit_Of_Life_700_Questions.pdf"
-       download>
-       ⬇️ Download PDF
-    </a>
+<section class="stats">
 
-</div>
+    <div class="stat">
+        <h2>700+</h2>
+        <p>Total Questions</p>
+    </div>
+
+    <div class="stat">
+        <h2>500</h2>
+        <p>Practice Questions</p>
+    </div>
+
+    <div class="stat">
+        <h2>200</h2>
+        <p>Active Recall Questions</p>
+    </div>
+
+</section>
+
+<section class="booklet">
+
+    <div class="card">
+
+        <h2>📚 700 Questions Booklet</h2>
+
+        <p>
+            Cell: The Unit of Life — complete question bank
+            covering important NCERT concepts, practice questions
+            and active recall.
+        </p>
+
+        <div class="buttons">
+
+            <a
+                class="btn primary"
+                href="Cell_The_Unit_Of_Life_700_Questions.pdf"
+                target="_blank">
+                📖 Open PDF
+            </a>
+
+            <a
+                class="btn secondary"
+                href="Cell_The_Unit_Of_Life_700_Questions.pdf"
+                download>
+                ⬇️ Download PDF
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="preview">
+
+    <h2>📖 PDF Preview</h2>
+
+    <div class="pdf-box">
+
+        <iframe
+            src="Cell_The_Unit_Of_Life_700_Questions.pdf">
+        </iframe>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        Made for serious NEET aspirants by
+        <strong>TG DETECTOR</strong>
+    </p>
+
+    <p style="margin-top:10px;">
+        © 2026 TG DETECTOR
+    </p>
+
+</footer>
 
 </body>
 </html>
